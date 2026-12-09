@@ -249,7 +249,7 @@
     "time": "04:30 PM",
     "venue": "Umayal Ramanathan Teaching Complex (UTC) Room 211",
     "poster": "/media/pictures/events/kollywood.jpeg",
-    "drivelink": "",
+    "drivelink": "https://docs.google.com/document/d/1rlgvTfXlTZ2qid4x7ia92UaEO6hyJs07/edit?usp=drive_link&ouid=104419714379938081424&rtpof=true&sd=true",
     "eventStatus": "completed"
   },
   {
@@ -260,7 +260,7 @@
     "time": "All Day",
     "venue": "Anna University",
     "poster": "/media/pictures/events/scan.jpeg",
-    "drivelink": "",
+    "drivelink": "https://docs.google.com/document/d/1OTJwL32guzYKc2CMjraq5fSsFPvgoPhun1eaZRI57-w/edit?usp=drive_link",
     "eventStatus": "completed"
   },
   {
@@ -271,8 +271,59 @@
     "time": "04:30 PM",
     "venue": "Red Building Room 75",
     "poster": "/media/pictures/events/astro.jpeg",
-    "drivelink": "",
+    "drivelink": "https://docs.google.com/document/d/1Z_eMcLkpQ6U4NNlguvwoLhEFguGdizJDuzqnUTjedI0/edit?usp=drive_link",
+    "eventStatus": "completed"
+  },
+
+  {
+    "id": 26,
+    "title": "MEME.EXE",
+    "description": "Quizzers Anonymous X ECEA Presents MEME.EXE - Resonance'26",
+    "date": "09/10/2026",
+    "time": "09:00 AM",
+    "venue": "Mini Auditorium, ECE Dept",
+    "poster": "/media/pictures/events/meme.webp",
+    "drivelink": "https://docs.google.com/document/d/15b9BVKTT7MAj9yCPpLbPcJ6tf1Qworpd/edit?usp=drive_link&ouid=104419714379938081424&rtpof=true&sd=true",
+    "eventStatus": "completed"
+  },
+  {
+    "id": 27,
+    "title": "Isai Mazhai",
+    "description": "Quizzers Anonymous X CSEA Presents Isai Mazhai - SYNC'26",
+    "date": "26/09/2026",
+    "time": "10:00 AM",
+    "venue": "Turing Hall, DCSE",
+    "poster": "/media/pictures/events/isai.jpg",
+    "drivelink": "https://docs.google.com/document/d/14Pt4U3gE52MLx-QJRIQm9Qeq-Bh6PEwD/edit?usp=drive_link&ouid=104419714379938081424&rtpof=true&sd=true",
+    "eventStatus": "completed"
+  },
+  {
+    "id": 28,
+    "title": "Nyabagam Varuthe",
+    "description": "Quizzers Anonymous X SAAS Presents Nyabagam Varuthe - A Nostalgia Quiz for Agni'26",
+    "date": "23/10/2026",
+    "time": "",
+    "venue": "Red Building Room 75",
+    "poster": "/media/pictures/events/nyabagam.webp",
+    "drivelink": "https://drive.google.com/file/d/1XPmbVe76-KhhoGdJcN-zEwpJdJPnlfn0/view?usp=drive_link",
+    "eventStatus": "completed"
+  },
+  {
+    "id": 29,
+    "title": "Fandom Quiz",
+    "description": "Quizzers Anonymous X Ice Breaker Presents The Fandom Quiz",
+    "date": "21/10/2026",
+    "time": "11:00 AM",
+    "venue": "Turing Hall, DCSE",
+    "poster": "/media/pictures/events/fandomQuiz.webp",
+    "drivelink": "https://docs.google.com/document/d/1sJ0gA1Bse1KRGHQmVxhj5QCujtS2fQm_FvR8fxJ-Mqg/edit?usp=drive_link",
     "eventStatus": "completed"
   }
+
+
+
+
+
+
 ]
   

@@ -338,6 +338,142 @@
     "caption": "Zifo Quiz 2026",
     "category": "events",
     "year": 2026
-  }
+  },
+  
+  
+
+  {
+    "id": 49,
+    "src": "/media/pictures/gallery/nyabagam1.jpg",
+    "caption": "Nyabagam Varuthe - Nostolgia Quiz'26",
+    "category": "events",
+    "year": 2026
+  },
+
+  {
+    "id": 50,
+    "src": "/media/pictures/gallery/nyabagam2.jpg",
+    "caption": "Nyabagam Varuthe - Nostolgia Quiz Agni'26",
+    "category": "events",
+    "year": 2026
+  },
+
+  {
+    "id": 51,
+    "src": "/media/pictures/gallery/nyabagam3.jpg",
+    "caption": "Nyabagam Varuthe - Nostolgia Quiz Agni'26",
+    "category": "events",
+    "year": 2026
+  },
+
+
+  {
+    "id": 52,
+    "src": "/media/pictures/gallery/webSeries1.jpg",
+    "caption": "Web Series Quiz Agni'26",
+    "category": "events",
+    "year": 2026
+  },
     
+  {
+    "id": 53,
+    "src": "/media/pictures/gallery/webSeries2.jpeg",
+    "caption": "Web Series Quiz Agni'26",
+    "category": "events",
+    "year": 2026
+  },
+  {
+    "id": 54,
+    "src": "/media/pictures/gallery/ice1.jpg",
+    "caption": "Fandom Quiz - Icebreaker'26",
+    "category": "events",
+    "year": 2026
+  },
+  {
+    "id": 55,
+    "src": "/media/pictures/gallery/ice2.jpg",
+    "caption": "Fandom Quiz - Icebreaker'26",
+    "category": "events",
+    "year": 2026
+  },
+
+
+  {
+    "id": 56,
+    "src": "/media/pictures/gallery/isai1.jpg",
+    "caption": "Isai Mazhai - Music Director Quiz SYNC'26",
+    "category": "events",
+    "year": 2026
+  },
+  {
+    "id": 57,
+    "src": "/media/pictures/gallery/isai2.jpg",
+    "caption": "Isai Mazhai - Music Director Quiz SYNC'26",
+    "category": "events",
+    "year": 2026
+  },
+  {
+    "id": 58,
+    "src": "/media/pictures/gallery/isai3.jpg",
+    "caption": "Isai Mazhai - Music Director Quiz SYNC'26",
+    "category": "events",
+    "year": 2026
+  },
+  {
+    "id": 59,
+    "src": "/media/pictures/gallery/memeRes1.jpg",
+    "caption": "Meme.exe - Resonance'26",
+    "category": "events",
+    "year": 2026
+  },
+  {
+    "id": 60,
+    "src": "/media/pictures/gallery/memeRes2.jpg",
+    "caption": "Meme.exe - Resonance'26",
+    "category": "events",
+    "year": 2026
+  },
+  {
+    "id": 61,
+    "src": "/media/pictures/gallery/memeRes3.jpg",
+    "caption": "Meme.exe - Resonance'26",
+    "category": "events",
+    "year": 2026
+  },
+  {
+    "id": 62,
+    "src": "/media/pictures/gallery/scan1.jpg",
+    "caption": "Scan & Score Quiz '26",
+    "category": "events",
+    "year": 2026
+  },{
+    "id": 63,
+    "src": "/media/pictures/gallery/scan2.jpg",
+    "caption": "Scan & Score Quiz '26",
+    "category": "events",
+    "year": 2026
+  },
+
+  {
+    "id": 64,
+    "src": "/media/pictures/gallery/astro1.jpg",
+    "caption": "Vinveli Nayagaa - Astro Quiz'26",
+    "category": "events",
+    "year": 2026
+  },
+  {
+    "id": 65,
+    "src": "/media/pictures/gallery/astro2.jpg",
+    "caption": "Vinveli Nayagaa - Astro Quiz'26",
+    "category": "events",
+    "year": 2026
+  },
+  {
+    "id": 66,
+    "src": "/media/pictures/gallery/astro3.jpg",
+    "caption": "Vinveli Nayagaa - Astro Quiz'26",
+    "category": "events",
+    "year": 2026
+  }
+
 ]
